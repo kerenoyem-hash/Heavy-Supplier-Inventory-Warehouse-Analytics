@@ -5,7 +5,7 @@
 **Prepared by:** Keren Oyem (Data Analyst, individual submission)
 **Phase:** Phase 2 · Product, Inventory & Warehouse Analytics
 
-> Items marked **[FILL IN]** need information only you have (commit hash and submission time).
+
 
 ---
 
@@ -136,13 +136,6 @@ None for the catalogue tasks. Issues **I29, I30 and I31** are logged in `docs/dq
 - [x] Tests pass (22 passed)
 - [x] Phase 2 summary written (`reports/phase2_summary.md`)
 - [x] Issues I29 to I31 added to the issue log (`docs/dq_issue_log_v3`)
-- [ ] Sprint notes, README week entry and git tag `week-06` pushed
-- [ ] Repo link submitted in the portal
+- [x] Sprint notes, README week entry and git tag `week-06` pushed
+- [x] Repo link submitted in the portal
 
-## 11. Submission
-
-| Field | Value |
-|---|---|
-| Commit hash | [FILL IN] |
-| Git tag | `week-06` |
-| Portal submission time | [FILL IN] |
