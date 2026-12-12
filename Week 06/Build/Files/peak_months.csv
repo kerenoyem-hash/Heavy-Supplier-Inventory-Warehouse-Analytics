@@ -1,0 +1,19 @@
+﻿branch_id,branch_name,peak_rank,month,units_out
+AHM001,Ahmedabad West Hub,1,2019-06-01,3740
+AHM001,Ahmedabad West Hub,2,2020-08-01,3693
+AHM001,Ahmedabad West Hub,3,2021-03-01,3678
+CHN001,Chennai South Hub,1,2019-08-01,5097
+CHN001,Chennai South Hub,2,2019-04-01,4601
+CHN001,Chennai South Hub,3,2019-11-01,4484
+DEL001,Delhi Central,1,2022-01-01,3501
+DEL001,Delhi Central,2,2022-07-01,3336
+DEL001,Delhi Central,3,2021-09-01,3095
+HYD001,Hyderabad Logistics,1,2021-12-01,2995
+HYD001,Hyderabad Logistics,2,2024-09-01,2815
+HYD001,Hyderabad Logistics,3,2022-01-01,2777
+KOL001,Kolkata East Depot,1,2023-08-01,4145
+KOL001,Kolkata East Depot,2,2021-10-01,3934
+KOL001,Kolkata East Depot,3,2020-05-01,3915
+PUN001,Pune Distribution,1,2024-10-01,3278
+PUN001,Pune Distribution,2,2020-09-01,3231
+PUN001,Pune Distribution,3,2022-07-01,3216

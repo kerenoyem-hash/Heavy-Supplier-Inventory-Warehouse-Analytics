@@ -1,0 +1,2 @@
+﻿product_id,product_name,from_branch,to_branch,from_cover_months,to_cover_months,cover_ratio,transfer_units,transfer_value,receiver_above_max_after,actionable
+P004,Track Chain TC-45,Hyderabad Logistics,Chennai South Hub,1702.0235294117647,840.0327645051195,2.026139457089464,36100,1173250000,True,False

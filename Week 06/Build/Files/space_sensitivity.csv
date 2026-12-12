@@ -1,0 +1,55 @@
+﻿branch_id,branch_name,utilisation_pct,stack_m,usable_fraction,is_base
+DEL001,Delhi Central,5117.196021642717,2.0,0.5,False
+PUN001,Pune Distribution,6065.533819366922,2.0,0.5,False
+CHN001,Chennai South Hub,5763.677199545978,2.0,0.5,False
+HYD001,Hyderabad Logistics,6502.791832098693,2.0,0.5,False
+KOL001,Kolkata East Depot,7382.590823379127,2.0,0.5,False
+AHM001,Ahmedabad West Hub,6628.580434061878,2.0,0.5,False
+DEL001,Delhi Central,4264.330018035598,2.0,0.6,False
+PUN001,Pune Distribution,5054.611516139103,2.0,0.6,False
+CHN001,Chennai South Hub,4803.064332954981,2.0,0.6,False
+HYD001,Hyderabad Logistics,5418.9931934155775,2.0,0.6,False
+KOL001,Kolkata East Depot,6152.159019482606,2.0,0.6,False
+AHM001,Ahmedabad West Hub,5523.817028384898,2.0,0.6,False
+DEL001,Delhi Central,3655.140015459084,2.0,0.7,False
+PUN001,Pune Distribution,4332.524156690659,2.0,0.7,False
+CHN001,Chennai South Hub,4116.912285389984,2.0,0.7,False
+HYD001,Hyderabad Logistics,4644.851308641923,2.0,0.7,False
+KOL001,Kolkata East Depot,5273.279159556519,2.0,0.7,False
+AHM001,Ahmedabad West Hub,4734.700310044198,2.0,0.7,False
+DEL001,Delhi Central,3411.4640144284785,3.0,0.5,False
+PUN001,Pune Distribution,4043.689212911281,3.0,0.5,False
+CHN001,Chennai South Hub,3842.4514663639848,3.0,0.5,False
+HYD001,Hyderabad Logistics,4335.194554732462,3.0,0.5,False
+KOL001,Kolkata East Depot,4921.727215586084,3.0,0.5,False
+AHM001,Ahmedabad West Hub,4419.053622707918,3.0,0.5,False
+DEL001,Delhi Central,2842.8866786903986,3.0,0.6,True
+PUN001,Pune Distribution,3369.741010759401,3.0,0.6,True
+CHN001,Chennai South Hub,3202.0428886366544,3.0,0.6,True
+HYD001,Hyderabad Logistics,3612.662128943719,3.0,0.6,True
+KOL001,Kolkata East Depot,4101.439346321737,3.0,0.6,True
+AHM001,Ahmedabad West Hub,3682.544685589932,3.0,0.6,True
+DEL001,Delhi Central,2436.7600103060563,3.0,0.7,False
+PUN001,Pune Distribution,2888.349437793773,3.0,0.7,False
+CHN001,Chennai South Hub,2744.6081902599894,3.0,0.7,False
+HYD001,Hyderabad Logistics,3096.567539094616,3.0,0.7,False
+KOL001,Kolkata East Depot,3515.5194397043465,3.0,0.7,False
+AHM001,Ahmedabad West Hub,3156.466873362799,3.0,0.7,False
+DEL001,Delhi Central,2558.5980108213585,4.0,0.5,False
+PUN001,Pune Distribution,3032.766909683461,4.0,0.5,False
+CHN001,Chennai South Hub,2881.838599772989,4.0,0.5,False
+HYD001,Hyderabad Logistics,3251.3959160493464,4.0,0.5,False
+KOL001,Kolkata East Depot,3691.2954116895635,4.0,0.5,False
+AHM001,Ahmedabad West Hub,3314.290217030939,4.0,0.5,False
+DEL001,Delhi Central,2132.165009017799,4.0,0.6,False
+PUN001,Pune Distribution,2527.3057580695513,4.0,0.6,False
+CHN001,Chennai South Hub,2401.5321664774906,4.0,0.6,False
+HYD001,Hyderabad Logistics,2709.4965967077887,4.0,0.6,False
+KOL001,Kolkata East Depot,3076.079509741303,4.0,0.6,False
+AHM001,Ahmedabad West Hub,2761.908514192449,4.0,0.6,False
+DEL001,Delhi Central,1827.570007729542,4.0,0.7,False
+PUN001,Pune Distribution,2166.2620783453294,4.0,0.7,False
+CHN001,Chennai South Hub,2058.456142694992,4.0,0.7,False
+HYD001,Hyderabad Logistics,2322.4256543209617,4.0,0.7,False
+KOL001,Kolkata East Depot,2636.6395797782593,4.0,0.7,False
+AHM001,Ahmedabad West Hub,2367.350155022099,4.0,0.7,False

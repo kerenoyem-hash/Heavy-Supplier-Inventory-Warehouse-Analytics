@@ -1,0 +1,7 @@
+﻿kpi,label,weight,effective_weight,direction
+outbound_units_per_employee,Outbound units per employee per month,0.25,0.3333333333333333,higher is better
+revenue_per_sqft,Revenue per sqft per month (INR),0.2,0.26666666666666666,higher is better
+cost_to_revenue,Operating cost / revenue,0.2,0.26666666666666666,lower is better
+order_to_delivery_days,Mean order-to-delivery days,0.15,0.0,lower is better
+po_on_time_rate,PO on-time receipt rate,0.1,0.0,higher is better
+customers_served,Distinct customers served,0.1,0.13333333333333333,higher is better
