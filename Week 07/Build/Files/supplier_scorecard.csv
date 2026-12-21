@@ -1,0 +1,9 @@
+﻿supplier_id,supplier_name,supplier_type,stated_lead_time,import_duty_rate,efficient,dominated_by,rank_equal_weight,spend_share_%,on_time_%,cancel_%,avg_delay_d,p90_delay_d,reliability_score,actual_minus_stated_d,ppv_vs_peers_pct,performance_gap_significant
+SUP0001,Shenzhen OEM Supplies,OEM,19,8,False,"SUP0003, SUP0004",4,12.64,84.923,9.885,0.496,3.0,5,0.496,-0.019,False
+SUP0002,Guangzhou Local Vendor Supplies,Local Vendor,10,12,True,,2,12.087,84.972,10.283,0.516,3.0,5,0.516,0.07,False
+SUP0003,Shanghai Distributor Supplies,Distributor,16,8,True,,1,12.559,85.017,10.221,0.531,3.0,4,0.531,0.023,False
+SUP0004,Ningbo Distributor Supplies,Distributor,18,8,False,SUP0003,3,12.186,84.835,10.182,0.497,3.0,3,0.497,0.069,False
+SUP0005,Tianjin OEM Supplies,OEM,28,5,False,SUP0008,6,12.901,85.33,9.527,0.485,2.0,3,0.485,0.045,False
+SUP0006,Qingdao Distributor Supplies,Distributor,10,15,False,SUP0002,6,12.535,85.211,9.414,0.501,3.0,3,0.501,-0.099,False
+SUP0007,Suzhou Local Vendor Supplies,Local Vendor,12,15,False,"SUP0002, SUP0006",8,12.514,84.672,9.941,0.528,3.0,5,0.528,-0.07,False
+SUP0008,Hangzhou OEM Supplies,OEM,26,5,True,,5,12.578,84.203,9.568,0.546,3.0,4,0.546,-0.019,False

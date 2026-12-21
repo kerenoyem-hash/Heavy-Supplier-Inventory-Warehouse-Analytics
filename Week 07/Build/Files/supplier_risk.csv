@@ -1,0 +1,9 @@
+﻿supplier_id,supplier_name,stated_lead_time,import_duty_rate,high_crit_share_of_own_%,share_of_company_high_crit_%,max_share_in_a_high_crit_product_%,exposure_days,status,spend_share_%,if_lost_lead_time_change_d,if_lost_duty_change_pp,if_lost_volume_increase_for_others_%,hhi_company
+SUP0005,Tianjin OEM Supplies,28,5,93.733,12.891,13.457,3.61,Long lead time,12.901,-1.563,0.662,14.812,0.125
+SUP0008,Hangzhou OEM Supplies,26,5,94.001,12.604,13.25,3.277,Long lead time,12.578,-1.23,0.643,14.387,0.125
+SUP0001,Shenzhen OEM Supplies,19,8,93.946,12.659,13.392,2.405,Normal,12.64,-0.224,0.213,14.468,0.125
+SUP0004,Ningbo Distributor Supplies,18,8,93.8,12.186,13.404,2.193,Normal,12.186,-0.076,0.204,13.878,0.125
+SUP0003,Shanghai Distributor Supplies,16,8,94.057,12.593,13.532,2.015,Normal,12.559,0.208,0.211,14.363,0.125
+SUP0007,Suzhou Local Vendor Supplies,12,15,93.728,12.503,13.605,1.5,Normal,12.514,0.78,-0.791,14.303,0.125
+SUP0006,Qingdao Distributor Supplies,10,15,93.539,12.499,13.51,1.25,Normal,12.535,1.068,-0.792,14.331,0.125
+SUP0002,Guangzhou Local Vendor Supplies,10,12,93.628,12.065,13.134,1.206,Normal,12.087,1.024,-0.348,13.749,0.125
