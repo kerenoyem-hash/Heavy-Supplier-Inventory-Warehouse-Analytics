@@ -67,17 +67,3 @@ Full entries are in `week-08/standups.docx`. Summary (planned sprint days):
 
 None.
 
-## Contribution tracker
-
-| Member | Tasks | Commits |
-|---|---|---|
-| Keren Oyem | E1 to E9 (all) and all sprint documents | [FILL: number of commits] |
-
-## Submission
-
-| Item | Value |
-|---|---|
-| Commit hash | [FILL] |
-| Tag | `week-08` |
-| Portal submission time | [FILL] |
-| Repository link | [FILL] |
