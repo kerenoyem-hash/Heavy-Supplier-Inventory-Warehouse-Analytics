@@ -10,21 +10,6 @@ A unified analytics project for a heavy-machinery spare-parts business with six 
 
 12 tables in `warehouse.duckdb` (about 605,000 rows, transactions January 2019 to January 2025): branches (6), products (30), inventory_master (180), suppliers (8), customers (500), sales_orders_header (20,000), sales_orders_lines (130,402), invoices (18,033), payments (19,257), purchase_orders_header (24,000), purchase_orders_lines (155,495), stock_ledger (237,230). Currency is INR; GST rates are 18% and 28%.
 
-## Repository structure
-
-```
-data/raw/            Original CSVs (read-only)
-data/processed/      Cleaned Parquet layer (Week 2)
-sql/                 Star-schema DDL and KPI queries
-src/                 cleaning.py, features.py, forecasting.py, optimisation.py
-notebooks/           01_data_profiling ... 11_anomaly_risk (numbered by week)
-models/              Saved models and model cards
-dashboards/          Power BI file, PDF and PNG exports
-reports/             Weekly insight briefs, phase summaries, final report
-docs/                ERD, data dictionary, KPI framework, data-quality log, risk register
-week-01 ... week-12/ One folder per sprint (sprint documents and outputs)
-tests/               Data-quality and pipeline tests
-```
 
 ## Setup
 
