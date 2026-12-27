@@ -35,11 +35,11 @@ Run Jupyter from the folder that contains `warehouse.duckdb` and `data/processed
 |---|---|---|---|
 | 1 | Set-up, data profiling, data model | Done | `notebooks/01_data_profiling.ipynb`, issue log v1 |
 | 2 | Cleaning, validation, integrity checks | Done | `src/cleaning.py`, `tests/`, `data/processed/`, issue log v2 (28 issues) |
-| 3 | Integration, features, baseline KPIs | [add entry] | |
-| 4 | Product performance and demand | [add entry] | |
-| 5 | Inventory health, turnover, ageing | [add entry] | |
-| 6 | Warehouse operations and efficiency | [add entry] | |
-| 7 | Supplier and procurement | [add entry] | |
+| 3 | Integration, features, baseline KPIs | Done | |
+| 4 | Product performance and demand | Done | |
+| 5 | Inventory health, turnover, ageing | Done | |
+| 6 | Warehouse operations and efficiency | Done | |
+| 7 | Supplier and procurement | Done | |
 | **8** | **Customer analytics, segmentation, churn** | **Done** | `notebooks/08_customer_analytics.ipynb`, `week-08/`, `models/churn_model.pkl`, model card, insight brief |
 | 9 | Demand and inventory forecasting | [add entry] | |
 | 10 | Inventory optimisation | [add entry] | |
