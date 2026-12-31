@@ -1,0 +1,24 @@
+HOLDOUT Jul-Dec 2024
+         model   WAPE     MAE    RMSE    bias
+           ets 0.3478 32.5273 40.8769  0.0414
+      lightgbm 0.3209 30.0045 37.4911  0.0495
+moving_average 0.3332 31.1590 39.3799 -0.0211
+         naive 0.4447 41.5824 53.2968  0.0093
+        sarima 0.3498 32.7117 41.1507  0.0241
+seasonal_naive 0.4396 41.1074 52.0200  0.0405
+Chosen mix WAPE: 0.3223
+Seasonal naive WAPE: 0.4396
+Beats baseline: True
+
+MODEL BY CLASS
+class    model
+   AX lightgbm
+   AY      ets
+   BX lightgbm
+   BY lightgbm
+   CX lightgbm
+   CY    naive
+
+Forecast units Jan-Jun 2025: 101,045
+Pairs above max in Jun 2025: 180 of 180
+Median months of cover: 1,121

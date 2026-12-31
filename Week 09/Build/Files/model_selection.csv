@@ -1,0 +1,7 @@
+class,model
+AX,lightgbm
+AY,ets
+BX,lightgbm
+BY,lightgbm
+CX,lightgbm
+CY,naive
