@@ -1,0 +1,11 @@
+scenario,policy,cycle_service_%,fill_rate_%,mean_p_stockout_year_%,avg_stock_value_INR_m
+base,current,56.98,92.85,77.1,387.77
+base,recommended,94.3,97.76,68.12,192.04
+demand +20%,current,47.49,90.0,87.8,375.22
+demand +20%,recommended,88.63,94.67,91.59,171.29
+demand -20%,current,68.83,95.64,60.47,402.23
+demand -20%,recommended,98.27,99.48,25.65,216.54
+lead time +25%,current,46.31,89.81,85.48,365.77
+lead time +25%,recommended,89.11,95.1,87.89,163.37
+loss of top supplier,current,61.37,94.0,72.89,396.14
+loss of top supplier,recommended,95.97,98.49,56.27,203.22
